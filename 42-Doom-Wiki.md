@@ -1,5 +1,3 @@
-# 42-Doom Wiki
-
 This collection of wiki pages is meant to describe program's behaviors and the possible user interactions with each available sub-menus.
 
 ## Breakdown
