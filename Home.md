@@ -17,6 +17,6 @@ This collection of wiki pages is meant to describe program's behaviors and the p
 
 > Tweak few parameters to modify user experience or engine's behavior
 
-### Error management
+### [Error management](https://github.com/kibotrel/42-Doom/wiki/Error-Management)
 
 > Explain program's premature termination
