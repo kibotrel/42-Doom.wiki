@@ -17,7 +17,7 @@ Each **macro** except `E_P`, `E_P_NAME` and `E_FLOAT` which are deprecated, `NB_
 void    clean(t_env *env, uint8_t error)
 ```
 
-`env` points to the structure that stores almost everything from our program (defined in [structs.h](https://github.com/kibotrel/42-Doom/blob/master/incs/structs.h) so does the **allocated memory** and the **error message array**. Given an `error` defined in enum `t_status`, `clean()` **frees used memory and display the right message on the standard output** before [`exit()`](http://man7.org/linux/man-pages/man3/exit.3.html) with `error` as parameter. As explained in [README.md](https://github.com/kibotrel/42-Doom/blob/master/README.md) under "Error management" section you can retrieve the termination code using the following command in your shell : 
+`env` points to the structure that stores almost everything from our program (defined in [structs.h](https://github.com/kibotrel/42-Doom/blob/master/incs/structs.h) so does the **allocated memory** and the **error message array**. Given an `error` defined in enum `t_status`, `clean()` **frees used memory and display the right message on the standard output** before [`exit()`](http://man7.org/linux/man-pages/man3/exit.3.html) with `error` as parameter. As explained in [README.md](https://github.com/kibotrel/42-Doom/blob/master/README.md#error-management), you can retrieve the termination code using the following command in your shell : 
 
 ```Shell
 $> echo $?
