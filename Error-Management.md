@@ -11,7 +11,7 @@ typedef enum    e_status
 }               t_status;
 ```
 
-Each **macro** except `E_P`, `E_P_NAME` and `E_FLOAT` which are deprecated, `NB_ERRORS` which is used to allocate memory for messages and `NOTHING`, `DEATH` and `WIN` which are game-states at program termination so it fall in the same function call as those errors, are used in the current version of the program and every single error is linked to a message defined in [env.h](https://github.com/kibotrel/42-Doom/blob/master/incs/env.h). So, when the program encounters an error it uses our [`clean()`](https://github.com/kibotrel/42-Doom/blob/master/srcs/clean/env.c) function prototyped as : 
+Each **macro** except `E_P`, `E_P_NAME` and `E_FLOAT` which are deprecated, `NB_ERRORS` which is used to allocate memory for messages and `NOTHING`, `DEATH` and `WIN` which are game-states at program termination so they fall in the same function call as those errors, are used in the current version of the program and every single error is linked to a message defined in [env.h](https://github.com/kibotrel/42-Doom/blob/master/incs/env.h). So, when the program encounters an error it uses our [`clean()`](https://github.com/kibotrel/42-Doom/blob/master/srcs/clean/env.c) function prototyped as : 
 
 ```C
 void    clean(t_env *env, uint8_t error)
