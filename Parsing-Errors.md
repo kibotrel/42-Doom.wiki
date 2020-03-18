@@ -32,7 +32,7 @@
 > This error is triggered when **the amount of vertices is invalid (e.g negative or null).**
 
 * **25** : `E_P_NB_VERTEX`
-> This error is triggered when **either the amount of vertices isn't enough to build a polygon or doesn't match the map header information.
+> This error is triggered when **either the amount of vertices isn't enough to build a polygon or doesn't match the map header information.**
 
 * **26** : `E_P_NB_SECTOR`
 > This error is triggered when **the amount of sectors doesn't match the map header information.**
