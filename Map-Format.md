@@ -12,6 +12,6 @@ total vertexes ? sectors ?
 ```
 
 |Parameter|Possible Values|Explanations
-:---: | :---: | :---:
-vertexes|`2 > ? > INF`| Higher than 2 because you need at least 3 vertices to build a polygon
-sectors|`0 > ? > INF`| Higher than 0 because you need at least 1 sector to play around 
+:---:|:---:|:---:
+vertexes|`2 > ? > INF`| It should be at least equal to 3 because it is the minimum vertices amount to build a polygon.
+sectors|`0 > ? > INF`| It needs at least 1 sector to play around in the game-submenu afterwards
