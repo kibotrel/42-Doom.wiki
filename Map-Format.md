@@ -13,5 +13,5 @@ total vertexes ? sectors ?
 
 | Parameter | Possible Values | Explanations
 :---: | :---: | :---:
-vertexes | `2 > ? > +INFINITY` | Strictly higher than 2 because you need at least 3 vertices to build a polygon
-sectors | `0 > ? > +INFINITY` | Strictly higher than 0 because you need at least 1 sector to play around 
+vertexes | `2 > ? > INF` | Strictly higher than 2 because you need at least 3 vertices to build a polygon
+sectors | `0 > ? > INF` | Strictly higher than 0 because you need at least 1 sector to play around 
