@@ -11,7 +11,7 @@ This section contains critical informations about the file content (vertices and
 total vertexes ? sectors ?
 ```
 
-| Parameter | Possible Values | Explanations
+|Parameter|Possible Values|Explanations
 :---: | :---: | :---:
-vertexes | `2 > ? > INF` | Strictly higher than 2 because you need at least 3 vertices to build a polygon
-sectors | `0 > ? > INF` | Strictly higher than 0 because you need at least 1 sector to play around 
+vertexes|`2 > ? > INF`| Higher than 2 because you need at least 3 vertices to build a polygon
+sectors|`0 > ? > INF`| Higher than 0 because you need at least 1 sector to play around 
