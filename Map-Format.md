@@ -5,7 +5,7 @@ In the following explanations, `"?"` represent where the numerical values should
 ## Breakdown
 ### Header : 
 
-This section contains critical informations about the file content (vertices and sectors amount). **This line must be at the top of the file** and formatted as : 
+This section contains critical informations about the file content (vertices and sectors amount). **This line must be at the top of the file.**
 
 ```
 total vertexes ? sectors ?
