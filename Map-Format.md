@@ -62,8 +62,8 @@ data|`-INF > ? > +INF`|Used in various way (money generation, elevation etc...),
 light|`-1 >= INT_MAX`|Must be a color so up to `0xFFFFFF` which is the highest color value possible.
 h_floor|`-INF > ? > +INF`|Must be strictly lower than `h_ceil`.
 h_ceil|`-INF > ? > +INF`|Must be strictly higher than `h_floor.
-gravity|`0 > ? <= 100|Negative gravity isn't possible and high ones aren't handled.
-friction|`0 >= ? <= 100|Negative friction isn't friction possible and high ones aren't handled.
+gravity|`0 > ? <= 100`|Negative gravity isn't possible and high ones aren't handled.
+friction|`0 >= ? <= 100`|Negative friction isn't friction possible and high ones aren't handled.
 vertex_num|`0 >= ? > +INF`|Acts as a lookup variable.
 vertexes|`0 >= ? > +INF`|A list of referenced vertices.
 portals|`0 >= ? > +INF`|A list of linked sectors.
