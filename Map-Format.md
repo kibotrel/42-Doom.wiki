@@ -1,4 +1,4 @@
-Level data is stored in simple text files (example [here]()) formatted in a way that is easy to parse and process but hard to read and understand on user side. By design, the file is read line by line so each object declaration must fit on a single line and informations come in a certain order to ensure the file integrity and coherence to build playable levels out of them.
+Level data is stored in simple text files (example [here](https://github.com/kibotrel/42-Doom/blob/master/maps/island_basement.data)) formatted in a way that is easy to parse and process but hard to read and understand on user side. By design, the file is read line by line so each object declaration must fit on a single line and informations come in a certain order to ensure the file integrity and coherence to build playable levels out of them.
 
 In the following explanations, `"?"` represent where the numerical values should be set for parameter.
 
