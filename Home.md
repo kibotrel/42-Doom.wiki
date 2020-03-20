@@ -18,6 +18,6 @@ This collection of wiki pages is meant to describe program's behaviours and the 
 
 > Understand program's premature termination.
 
-### Map format
+### [Map format](https://github.com/kibotrel/42-Doom/wiki/Map-Format)
 
 > Learn how our level data is organised.
