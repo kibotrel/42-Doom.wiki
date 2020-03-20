@@ -38,7 +38,7 @@ Click on the sub-category name to be redirected by the related errors.
 > On top of graphic output we wanted to add somewhat of an audio atmosphere. To accomplish the goal we used [**sndfile**](http://www.mega-nerd.com/libsndfile/) to retrieve critical informations or [Waveform](https://en.wikipedia.org/wiki/WAV) (.wav) audio streams and [**ao**](https://www.xiph.org/ao/) to playback buffered frequencies. Like for **SDL2** and **SDL_TTF** we need to protect some functions so that the program's execution goes smoothly.
 
 ### [Parsing :](https://github.com/kibotrel/42-Doom/wiki/Parsing-Errors) 
-> Since our map is a plain text file (example map available [here](https://github.com/kibotrel/42-Doom/blob/master/maps/island_basement.data)), we must ensure that a lot of data in it is valid at some point during the parsing because the user is able to modify the map data itself. See our [map format]() to fix the following errors by hand.
+> Since our map is a plain text file (example map available [here](https://github.com/kibotrel/42-Doom/blob/master/maps/island_basement.data)), we must ensure that a lot of data in it is valid at some point during the parsing because the user is able to modify the map data itself. See our [map format](https://github.com/kibotrel/42-Doom/wiki/Map-Format) to fix the following errors by hand.
 
 ### [Miscellaneous :](https://github.com/kibotrel/42-Doom/wiki/Miscellaneous-Errors)
 > The corresponding errors are either common or don't directly concern our source-code but need to be handled nonetheless to ensure the process integrity.
