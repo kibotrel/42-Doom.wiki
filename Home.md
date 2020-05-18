@@ -10,7 +10,7 @@ This collection of wiki pages is meant to describe program's behaviours and the 
 
 > Build infinite amount of levels using a vast selection of features.
 
-### Settings
+### [Settings](https://github.com/kibotrel/42-Doom/wiki/Settings)
 
 > Tweak few parameters to modify user experience or engine's behaviour.
 
