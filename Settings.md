@@ -17,7 +17,7 @@ This menu is accessible from the main one. It allows the user to tweak some para
 * **Mode** : `Easy / Normal / Hard`
 > Sets some game-rules depending of the selected difficulty. In `Easy`, the player has unlimited ammos, takes 50% damages and gets 200% regeneration rate on heal-pads. In `Normal`, no-more unlimited fire, 20 magazines and basic damage/heal. Finally in `Hard`, the player has only 10 magazines, takes 200% damages and gets 50% regeneration rate on heal-pads.
 
-* **Resolution** : `720p/ 768p / 900p / 1080p`
+* **Resolution** : `720p / 768p / 900p / 1080p`
 > Selects the display quality of the game, nothing more, nothing less.
 
 * **FOV** : `30 - 245`
